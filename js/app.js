@@ -65,7 +65,7 @@ function verificarError() {
 
 function mostrarResultados(ciudad, pais) {
     let addId = "90295b02e09a2ff2622e1c4be5c7da92";
-    let url = `http://api.openweathermap.org/geo/1.0/direct?q=${ciudad},${pais}&appid=${addId}`
+    let url = `https://api.openweathermap.org/geo/1.0/direct?q=${ciudad},${pais}&appid=${addId}`
 
     
     spinner();
